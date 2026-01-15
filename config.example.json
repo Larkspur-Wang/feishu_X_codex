@@ -1,0 +1,22 @@
+{
+  "appId": "cli_xxx",
+  "appSecret": "xxxx",
+  "encryptKey": "",
+  "verificationToken": "",
+  "webhookUrl": "https://open.feishu.cn/open-apis/bot/v2/hook/xxxx",
+  "allowedOpenIds": ["ou_xxxxx"],
+  "debugLogs": true,
+  "replyOnReceive": true,
+  "replyText": "已送入 Codex",
+  "idlePushMs": 10000,
+  "sendToUserOnIdle": true,
+  "maxMessageChars": 3500,
+  "mode": "tui",
+  "outputSource": "session",
+  "codexHome": "",
+  "codexCommand": "codex",
+  "codexArgs": [],
+  "workingDir": "",
+  "outputMaxBytes": 20000,
+  "env": {}
+}
